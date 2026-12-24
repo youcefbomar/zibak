@@ -1,0 +1,14 @@
+hide_scroll=true
+mode=drun
+width=30%
+lines=10
+line_wrap=word
+term=foot
+location=center
+matching=fuzzy
+insensitive=true
+no_actions=true
+dynamic_lines=true
+prompt=Launch
+allow_images=true
+image_size=22

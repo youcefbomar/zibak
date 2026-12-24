@@ -1,0 +1,92 @@
+/* Minimal black & white theme */
+
+* {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 15px;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+window {
+  background-color: rgba(0, 0, 0, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 10px;
+  color: #ffffff;
+}
+
+/* Search field */
+#input {
+  margin: 2px 4px 10px 4px;
+  padding: 12px 14px;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  caret-color: #ffffff;
+}
+
+#input:focus {
+  border-color: rgba(255, 255, 255, 0.40);
+}
+
+/* Hide the magnifier inside the search field, keep entry icons */
+#input #img {
+  opacity: 0;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Application icons */
+#img {
+  min-width: 22px;
+  min-height: 22px;
+  margin-right: 4px;
+}
+
+#scroll {
+  margin: 0;
+}
+
+#inner-box,
+#outer-box {
+  background-color: transparent;
+}
+
+/* List entries */
+#entry {
+  padding: 10px 14px;
+  margin: 2px 0;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+#entry:selected {
+  background-color: #ffffff;
+}
+
+#text {
+  color: #a8a8a8;
+  margin: 0 4px;
+}
+
+#text:selected {
+  color: #000000;
+  font-weight: 600;
+}
+
+/* Scrollbar (only visible if hide_scroll is off) */
+scrollbar {
+  background: transparent;
+  min-width: 4px;
+}
+
+scrollbar slider {
+  background: rgba(255, 255, 255, 0.20);
+  border-radius: 4px;
+  min-width: 4px;
+  min-height: 24px;
+}

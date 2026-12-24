@@ -1,0 +1,96 @@
+/* Minimal black bar */
+
+@define-color bg     #000000;
+@define-color fg     #ffffff;
+@define-color muted  #a8a8a8;
+@define-color dim    rgba(255, 255, 255, 0.10);
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 15px;
+    border: none;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: @bg;
+    color: @fg;
+    border-bottom: 1px solid @dim;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    padding: 0 10px;
+}
+
+#clock,
+#tray,
+#network,
+#pulseaudio {
+    padding: 0 10px;
+    color: @muted;
+    transition: color 0.2s ease;
+}
+
+#clock {
+    color: @fg;
+}
+
+#clock:hover,
+#network:hover,
+#pulseaudio:hover {
+    color: @fg;
+}
+
+#tray menu {
+    background-color: @bg;
+    color: @fg;
+    border: 1px solid @dim;
+}
+
+#workspaces {
+    padding: 0 6px;
+}
+
+#workspaces button {
+    all: unset;
+    min-width: 10px;
+    padding: 0 4px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.55);
+    transition: color 0.2s ease;
+}
+
+#workspaces button:hover {
+    color: rgba(255, 255, 255, 0.70);
+}
+
+#workspaces button.active {
+    font-weight: 700;
+    color: white;
+}
+
+#workspaces button.empty {
+    color: rgba(255, 255, 255, 0.15);
+}
+
+#workspaces button.empty.active {
+    font-weight: 700;
+    color: @fg;
+}
+
+#pulseaudio.muted {
+    color: #ff5555;
+}
+
+tooltip {
+    background-color: @bg;
+    border: 1px solid @dim;
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: @fg;
+}
